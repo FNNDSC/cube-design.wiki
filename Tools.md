@@ -40,4 +40,11 @@
    - Free
    - Open source
    - http://s2013.siggraph.org/attendees/real-time-live/events/slicedrop-collaborative-medical-imaging-browser
-   - http://slicedrop.com/ 
+   - http://slicedrop.com/
+
+  * DWV - DICOM Web Viewer
+   - Advanced drag and drop viewer
+   - Web application
+   - Free
+   - Open source
+   - https://ivmartel.github.io/dwv/
